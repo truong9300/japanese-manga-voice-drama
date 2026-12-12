@@ -60,6 +60,8 @@
 
 - Use `/opt/hatch/bin/tts` with `speak` and the target language code, such as `--language ja` for Japanese or `--language vi` for Vietnamese.
 
+- Choose voices whose accent metadata matches the target language, such as Japanese accent voices for a Japanese episode, because a foreign accent voice reading the target language still sounds foreign even when the pronunciation is correct, and state the accent of each voice when you deliver.
+
 - Test one short clip first and fall back to the default voice for a speaker only when that voice fails or produces silent audio.
 
 - Measure every clip duration with `ffprobe` and hold each reveal step for the exact duration of its clip.
