@@ -40,6 +40,8 @@
 
 - Eye check every designed page cell by cell before you assemble the film and fix any bubble, title text or subtitle that covers a face, because a text overlap check on the final frames alone misses cells that are revealed and then left on screen.
 
+- Keep a clear visible gap between every bubble edge, tail and subtitle and the nearest face, and zoom into each cell when you check, because a bubble that only touches a cheek, nose or hairline at full page size still reads as covering the face on a phone.
+
 - Write Japanese bubble text vertically from top to bottom with columns from right to left.
 
 - Render Japanese text with a real Japanese font such as Noto Sans CJK JP and never ask an image model to draw the text.
