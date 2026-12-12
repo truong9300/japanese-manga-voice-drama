@@ -34,7 +34,11 @@
 
 - Draw each speech bubble inside the artwork itself and never in white margin outside the drawing.
 
-- Place the bubble over background or body areas and never over a face, head or hands.
+- Place the bubble only over an area with no face in it, such as empty background, sky, wall, shelves or a body area, and never let bubble text, the bubble outline, its tail or its spiky edge touch or cover any face, head or hands, including background characters.
+
+- Map the face positions in each cell before you place its bubble, and when a cell has no face free area large enough, move the bubble to the emptiest background corner, shrink or split the bubble, or recrop the panel to open background space instead of covering a face.
+
+- Eye check every designed page cell by cell before you assemble the film and fix any bubble, title text or subtitle that covers a face, because a text overlap check on the final frames alone misses cells that are revealed and then left on screen.
 
 - Write Japanese bubble text vertically from top to bottom with columns from right to left.
 
