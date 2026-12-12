@@ -26,6 +26,10 @@
 
 - Generate panel art for the cell shape you need when you can, because tall portrait art stays small in wide bottom cells when you refuse to crop it.
 
+- Give every clip its own unique panel image with its own scene, camera angle and expression, and never reuse one panel across clips to save generation time.
+
+- Check for duplicate images before you assemble the film, with a one to one clip to image mapping check, a file hash check, a perceptual hash check for near duplicates, and an eye check of a labelled contact sheet of every panel, and only assemble after that check passes.
+
 ## Draw bubbles inside the artwork and scale text by emotion
 
 - Draw each speech bubble inside the artwork itself and never in white margin outside the drawing.
